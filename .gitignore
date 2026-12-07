@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+target/
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.jsonl
+*.redb
+.env
+.DS_Store
+tredo
